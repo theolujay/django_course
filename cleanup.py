@@ -10,3 +10,5 @@ for student in students_name:
     if student.startswith("A"):
         students_name.remove(student)
 print(students_name)
+
+print(students_name[0])
